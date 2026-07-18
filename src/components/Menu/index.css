@@ -1,0 +1,85 @@
+.menu-page {
+  min-height: 100vh;
+  background: #0f0f13;
+  padding: 32px 0;
+}
+
+.menu-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.filter-section {
+  margin-top: 25px;
+  background: #1b1b25;
+  border: 1px solid #2d2d3d;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.filter-group {
+  margin-bottom: 20px;
+}
+
+.filter-title {
+  color: #b6b6c6;
+  font-size: 13px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.filter-options {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-options button {
+  border: none;
+  background: #2a2a36;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.filter-options .active {
+  background: #ff6b00;
+}
+
+.search-container {
+  display: flex;
+  gap: 10px;
+}
+
+.search-container input {
+  flex: 1;
+  height: 42px;
+  background: #111117;
+  border: 1px solid #333346;
+  border-radius: 8px;
+  padding: 0 15px;
+  color: white;
+}
+
+.search-container button {
+  background: #ff6b00;
+  color: white;
+  border: none;
+  padding: 0 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.items-count {
+  color: #999;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
